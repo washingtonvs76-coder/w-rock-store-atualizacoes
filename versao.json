@@ -7,10 +7,10 @@
     "sha256": "6867154155772125cd9111a43d22dbd7329194ee682825048a35bf92f939eb2c"
   },
   "admin": {
-    "versaoCodigo": 12,
-    "versaoNome": "12",
+    "versaoCodigo": 13,
+    "versaoNome": "13",
     "pacote": "br.com.wrockstore.loja.admin",
     "apk": "https://raw.githubusercontent.com/washingtonvs76-coder/w-rock-store-atualizacoes/main/admin.apk.b64",
-    "sha256": "0c208bca043a3796c21b36e067af573257e24cbaf5d92e1597bf6d1276573294"
+    "sha256": "a1545a5876126d5de1d31a1610395c4eb85ed46faecb1b9ace540d50f6817d3f"
   }
 }
