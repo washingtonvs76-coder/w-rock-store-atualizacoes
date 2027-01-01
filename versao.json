@@ -1,0 +1,16 @@
+{
+  "cliente": {
+    "versaoCodigo": 3,
+    "versaoNome": "3",
+    "pacote": "br.com.wrockstore.loja",
+    "apk": "https://raw.githubusercontent.com/washingtonvs76-coder/w-rock-store-atualizacoes/main/cliente.apk.b64",
+    "sha256": "6867154155772125cd9111a43d22dbd7329194ee682825048a35bf92f939eb2c"
+  },
+  "admin": {
+    "versaoCodigo": 7,
+    "versaoNome": "7",
+    "pacote": "br.com.wrockstore.loja.admin",
+    "apk": "https://raw.githubusercontent.com/washingtonvs76-coder/w-rock-store-atualizacoes/main/admin.apk.b64",
+    "sha256": "3c9b3a74502577f8c5cf3d6501902977a2ac05abbd02f538e2357741bc0a66d8"
+  }
+}
